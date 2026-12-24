@@ -10,4 +10,12 @@ Khaled Abidi
 
 ## Site web
 
-[Consulter mon site web](https://khaledabidi42-lgtm.github.io/outillage-github/)
+[Adresse GitHub Pages (si activée)](https://khaled-abidi-tech.github.io/outillage-github/)
+
+[Portfolio professionnel](https://khaled-abidi-tech.github.io/)
+
+## Compétences mises en pratique
+
+- Gestion de versions et commits GitHub.
+- Documentation Markdown, suivi des Issues et licence MIT.
+- Publication d'une page HTML simple avec GitHub Pages (laboratoire scolaire).
